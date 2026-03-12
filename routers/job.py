@@ -6,7 +6,8 @@ from schemas.job import StoryJobResponse
 
 router = APIRouter(
     prefix="/jobs",
-    tags=["jobs"]
+    tags=["jobs"],
+    responses={404: {"description": "Not found"}},
 )
 
 

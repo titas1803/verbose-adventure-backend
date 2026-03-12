@@ -4,6 +4,7 @@
 #ignore env file
 .venv/
 venv/
+*.env
 
 # ignore pycache files.
 __pycache__/

@@ -1,0 +1,1 @@
+# Backend of a Verbose adventure game using fastAPI and OpenAI
