@@ -1,0 +1,9 @@
+# ignore ide file
+.idea/
+
+#ignore env file
+.venv/
+venv/
+
+# ignore pycache files.
+__pycache__/
